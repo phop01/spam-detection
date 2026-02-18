@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #e9e9e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.wrapper {
+    width: 800px;
+    text-align: center;
+}
+
+.title {
+    background: #d9d9d9;
+    display: inline-block;
+    padding: 8px 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.panel {
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid #ccc;
+}
+
+.box {
+    flex: 1;
+    padding: 20px;
+}
+
+.box:first-child {
+    border-right: 2px solid #ccc;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    resize: none;
+    font-size: 15px;
+}
+
+.result {
+    height: 150px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    background: #fafafa;
+}
+
+.predict-btn {
+    margin-top: 20px;
+    background: #00c000;
+    color: white;
+    border: none;
+    padding: 10px 35px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #0a8f0a;
+    transition: 0.2s;
+}
+
+.predict-btn:hover {
+    transform: translateY(-2px);
+}
+
+.footer {
+    margin-top: 20px;
+    background: #d9d9d9;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.footer img {
+    width: 30px;
+    margin: 0 8px;
+}
+
+.footer p {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #555;
+}
